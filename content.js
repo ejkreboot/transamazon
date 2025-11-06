@@ -7,8 +7,12 @@
 
     // --- UI: floating action button ---
     function insertButton() {
+        const isTransactionsPage = /^https:\/\/www\.amazon\.[^/]+\/cpe\/yourpayments\/transactions/i.test(location.href);
+        if (!isTransactionsPage) return; // bail out quietly
+
         const id = 'amazon-extract-btn';
         if (document.getElementById(id)) return;
+        
         const btn = document.createElement('button');
         btn.id = id;
         btn.textContent = 'Extract Amazon Order Items';
