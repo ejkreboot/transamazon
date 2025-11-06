@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Transaction Annotator",
+  "version": "0.1",
+  "description": "Annotate Amazon transaction with items details (runs while you're logged in).",
+  "permissions": ["scripting", "activeTab", "downloads"],
+  "host_permissions": ["https://www.amazon.com/*", "https://smile.amazon.com/*"],
+  "icons": { "48": "icon48.png" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.amazon.com/*", "https://smile.amazon.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
