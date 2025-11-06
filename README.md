@@ -68,7 +68,7 @@ A browser extension that helps you track your Amazon purchases by automatically 
    - Or access it via: Your Account → Your Payments → Transactions
 
 3. **Extract Transaction Details**
-   - Look for the orange "Extract Amazon Order Items" button (bottom-right corner)
+   - Look for the "Extract Amazon Order Items" button (bottom-right corner)
    - Click the button and wait while it processes your transactions
    - Item details will appear inline below each transaction
 
@@ -78,8 +78,6 @@ A browser extension that helps you track your Amazon purchases by automatically 
      - Quantities purchased
      - Item prices (when available)
      - Direct links to order details
-
-## 🔧 Technical Details
 
 ### Permissions Required
 
